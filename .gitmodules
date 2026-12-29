@@ -4,4 +4,4 @@
 	branch = HEAD
 [submodule "allomr"]
 	path = allomr
-	url = https://github.com/cran/allomr
+	url = https://github.com/ziegenknauff/allomr
